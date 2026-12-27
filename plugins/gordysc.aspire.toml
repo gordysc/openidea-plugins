@@ -1,0 +1,6 @@
+repository = "https://github.com/gordysc/openidea-aspire"
+
+[[versions]]
+version = "0.4.0"
+package = "https://github.com/gordysc/openidea-aspire/releases/download/v0.4.0/gordysc.aspire-0.4.0.oiplugin"
+sha256 = "80ce08b690564fd5be8277b912a33a9888a0911e322779b272939be0abda1d9c"
